@@ -1,0 +1,21 @@
+config_version = "1"
+policy_version = "1"
+split = "scored"
+
+# Defaults are relative to main.py. Explicit paths are relative to the caller.
+# dataset = "dataset"
+# output = "reproduction/output.csv"
+# run_dir = "reproduction/traces"
+# ledger = "../private-campaign-ledger.sqlite"
+
+# This CLI performs offline configuration checks. Optional application
+# interpretation uses the repository's .env.example settings separately.
+mode = "off"
+approved_model_ids = []
+effort = "minimal"
+cumulative_ceiling_usd = 100
+planned_ceiling_usd = 95
+
+[policy]
+scope_cap_mode = "omit_missing"  # or "block_missing"
+projection_mode = "linear_when_supported"  # or "explicit_only"

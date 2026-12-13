@@ -1,0 +1,99 @@
+[
+  {
+    "review_id": "visual-amul-address-full",
+    "asset_digest": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "cue": "other_store_address",
+    "finding": "The address at the bottom reads WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136.",
+    "crop_pixels": [0, 0, 480, 600],
+    "pixel_bounds": [29, 484, 451, 519],
+    "present": true
+  },
+  {
+    "review_id": "visual-amul-address-top76",
+    "asset_digest": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "cue": "other_store_address",
+    "finding": "Review of the entire oriented top crop found no other legible store address. The lower Waluj address is wholly outside the crop.",
+    "crop_pixels": [0, 0, 480, 456],
+    "present": false
+  },
+  {
+    "review_id": "visual-jbl-running-caption",
+    "asset_digest": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "cue": "training_story",
+    "finding": "Forward-facing outdoor running shot with an on-screen caption mentioning a 5K and training camp.",
+    "time_seconds": "3/5",
+    "present": true
+  },
+  {
+    "review_id": "visual-jbl-ear-profile",
+    "asset_digest": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "cue": "fit_profile",
+    "finding": "A side profile shows the blue open-ear clip. The training caption is absent at this examined frame.",
+    "time_seconds": "1013/30",
+    "present": true
+  },
+  {
+    "review_id": "visual-starbucks-order-ahead",
+    "asset_digest": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "cue": "order_ahead",
+    "finding": "The screen reads “Order ahead in the app” over a customer holding a phone.",
+    "time_seconds": "16/5",
+    "present": true
+  },
+  {
+    "review_id": "visual-starbucks-pickup-selector",
+    "asset_digest": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "cue": "pickup_selector",
+    "finding": "A pickup-time list appears under the wording “Pick the time that works for you.”",
+    "time_seconds": "6",
+    "present": true
+  },
+  {
+    "review_id": "visual-cadbury-silent-gift",
+    "asset_digest": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "cue": "gift_and_search",
+    "finding": "The graphic reads “Send a free gift secretly to someone special” and “Search Cadbury Secret Santa.”",
+    "time_seconds": "18/25",
+    "present": true
+  },
+  {
+    "review_id": "visual-cadbury-live-booth",
+    "asset_digest": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "cue": "live_booth_opening",
+    "finding": "A live performer is visible behind the opening postal-booth graphic.",
+    "time_seconds": "17/25",
+    "present": true
+  },
+  {
+    "review_id": "visual-chagee-oolong-cup-count",
+    "asset_digest": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+    "cue": "cup_composition",
+    "finding": "One drink cup is pictured.",
+    "crop_pixels": [0, 0, 480, 600],
+    "present": true
+  },
+  {
+    "review_id": "visual-chagee-oolong-flavor",
+    "asset_digest": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+    "cue": "featured_flavor",
+    "finding": "The artwork labels the featured drink Da Hong Pao milk tea with cap.",
+    "crop_pixels": [0, 0, 480, 600],
+    "present": true
+  },
+  {
+    "review_id": "visual-chagee-matcha-cup-count",
+    "asset_digest": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "cue": "cup_composition",
+    "finding": "Two drink cups are pictured.",
+    "crop_pixels": [0, 0, 480, 600],
+    "present": true
+  },
+  {
+    "review_id": "visual-chagee-matcha-flavor",
+    "asset_digest": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "cue": "featured_flavor",
+    "finding": "The artwork labels the two featured drinks matcha latte and matcha latte with cap.",
+    "crop_pixels": [0, 0, 480, 600],
+    "present": true
+  }
+]
